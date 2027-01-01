@@ -4,24 +4,28 @@
 
 ## Phase One
 
-Phase One of this project is divided into three parts, as stated below:
+Phase One of this project is divided into three parts, as described below:
 
-### Part One:
+### Part One: Basic Layout and Designs
 
-Part One of this project contains the basic layout of the webpage, such as all the images and all of the styles that were going to be used to make it look better.
+The first part focused on creating the basic layout of the webOS, including adding images and adding the styles required to improve its appearance.
 
-It also contained the basic designs of the webpage, such as the header.
+It also included designing the main things of the webpage, such as the header.
 
-### Part Two:
+### Part Two: JavaScript 
 
-Part Two of Phase One was the implementation of JS functions, such as the continuous change in the time of the header, making the windows openable and closable, calculating the positions of the windows, dragging them, etc.
+The second part of Phase One focused on implementing JavaScript functions and adding features to the webpage.
 
-### Part Three:
+These included:
+1. Continuously updating the time displayed in the header.
+2. Making windows openable and closable.
+3. Calculating and managing the positions of windows.
+4. Window-dragging function.
 
-It was the making of basic apps, such as the Notes app, which I have started to work on.
+### Part Three: Basic Apps
 
----
+The third part focused on developing basic applications, such as the Notes app, which I have already started working on.
 
-All other things will be covered in the next phase.
+## What Will Be Done Next.
 
-**(As the project is still incomplete.)**
+All the remaining features and improvements will be made in the next phase of this project, as the project is still in progress.
