@@ -42,3 +42,9 @@ All the remaining features and improvements will be made in the next phase of th
 
 The opening and closing of windows doesn't work right now.
 Because I started working on the windows of the notes app which is messing with the code.
+
+### AI Usage
+
+AI was used in this project to find mistakes in the code.
+In the last change/commit AI was used to remove the notes app window. 
+So, functionality remains and window closes.
