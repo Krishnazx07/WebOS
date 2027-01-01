@@ -1,34 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-    <body style="background-image: url(Img/Koenigsegg.jpg);
-    background-size: cover; height:97vh;">
-        <div style="transform: translate(-50% -50%);  position: absolute; top: 50%; left: 50%; border: solid; width: 256px; border-radius: 8px; padding: 16px;">
-        <h1><bold>KOENIGSESS</bold></h1>
-        <h2>Experience Peak Luxury With Speed</h2>
-        <p></p>
-        <a href="https://open.spotify.com/playlist/2eGhBAjthCnYryW7uHLKU6">PlayList</a>
-        </div>
+  <body
+    style="
+      background-image: url(Img/Koenigsegg.jpg);
+      background-size: cover;
+      height: 97vh;
+    "
+  >
+    <div class="win" id="welcome">
+      <div
+        class="closebtn"
+        id="welcomeclose"
+        type="button"
+        aria-label="Close window"
+      ></div>
 
-        <div style="display: flex; justify-content: space-between; position: absolute; backdrop-filter:blur(10px); background-color: rgba(0, 0, 0, 0.25); color: #fff; width: 98.8%; border-radius: 8px;">
-            <p style="margin-left: 14px;">
-                <bold>
-                    KOS
-                </bold>
-            </p>
+      <div class="winhead" id="welcomeheader"></div>
 
-            <p style="justify-content:space-around; ">
-                EXPERIENCE LUXURY WITH PEAK BEAUTY
-            </p>
+      <p class="wintext">KOS</p>
+    </div>
 
-            <p id="TimeEle"
-            style="margin-left: 14px; justify-content:space-between; margin-right:10px;">
-                <bold>
-                11/19/2026 10:39 AM
-                </bold>
-            </p>
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        position: absolute;
+        backdrop-filter: blur(10px);
+        background-color: rgba(0, 0, 0, 0.25);
+        color: #fff;
+        width: 98.8%;
+        border-radius: 8px;
+      "
+    >
+      <p style="margin-left: 14px">
+        <bold id="welcomeopen" style="cursor: pointer"> KOS </bold>
+      </p>
 
-            <script src="script.js"></script>
-        </div>
+      <p style="justify-content: space-around">
+        EXPERIENCE LUXURY WITH PEAK BEAUTY
+      </p>
 
-    </body>
-</html> 
+      <p
+        id="TimeEle"
+        style="
+          margin-left: 14px;
+          justify-content: space-between;
+          margin-right: 10px;
+        "
+      >
+        <bold> 11/19/2026 10:39 AM </bold>
+      </p>
+    </div>
+
+    <div class="application" id="app">
+      <div class="icon1">
+        <img
+          src="Img/KOTES.png"
+          style="width: 64px; height: 64px; border-radius: 16px"
+        />
+        <p>KOTES</p>
+      </div>
+    </div>
+
+    <div class="win" id="kotes">
+      <div
+        class="closebtn"
+        id="kotesclose"
+        type="button"
+        aria-label="Close window"
+      ></div>
+
+      <div class="winhead" id="kotesheader"></div>
+
+      <p class="wintext">KOTES</p>
+    </div>
+
+    <script src="script.js"></script>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </body>
+</html>
