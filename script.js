@@ -54,12 +54,17 @@ function openWindow(element) {
 
 var welcomeClose = document.querySelector("#welcomeclose");
 var welcomeOpen = document.querySelector("#welcomeopen");
+var kotesOpen = document.querySelector("#kotesopen");
 
 welcomeClose.addEventListener("click", function() {
     closeWindow(welcomeScreen);
 });
 
 welcomeOpen.addEventListener("click", function() {
+    openWindow(welcomeScreen);
+});
+
+kotesOpen.addEventListener("click", function() {
     openWindow(welcomeScreen);
 });
 
