@@ -2,6 +2,11 @@
 
 **Project made for [Embassy](https://embassy.hackclub.com/)**
 
+## Zine Cover
+
+<img width="1398" height="2000" alt="Koenigsegg" src="https://github.com/user-attachments/assets/77268215-0250-4803-8a61-d80c2977b38e" />
+
+
 ## Phase One
 
 Phase One of this project is divided into three parts, as described below:
