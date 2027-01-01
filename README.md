@@ -14,6 +14,9 @@ It also included designing the main things of the webpage, such as the header.
 
 ### Part Two: JavaScript 
 
+<img width="959" height="476" alt="K OS" src="https://github.com/user-attachments/assets/db2cc114-a04d-4c55-a776-89b8360092ad" />
+
+
 The second part of Phase One focused on implementing JavaScript functions and adding features to the webpage.
 
 These included:
@@ -29,3 +32,8 @@ The third part focused on developing basic applications, such as the Notes app, 
 ## What Will Be Done Next.
 
 All the remaining features and improvements will be made in the next phase of this project, as the project is still in progress.
+
+### Broken Function
+
+The opening and closing of windows doesn't work right now.
+Because I started working on the windows of the notes app which is messing with the code.
